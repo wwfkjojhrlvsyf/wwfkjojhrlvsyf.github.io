@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂动漫网官网入口_在线动漫观看平台_天堂动漫网官网首页</title>
+<meta name="description" content="天堂动漫网官网入口为您提供最新在线动漫观看服务，涵盖热播番剧、经典动漫与更新日历，访问天堂动漫网官网入口即可畅看高清动漫。">
+<meta name="keywords" content="天堂动漫网官网入口,天堂动漫网,在线动漫观看">
+<meta property="og:title" content="天堂动漫网官网入口_在线动漫观看平台">
+<meta property="og:description" content="天堂动漫网官网入口，热播番剧、经典动漫与更新日历，随时畅看高清动漫。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3a8c;
+  --brand-2:#5b6ee1;
+  --accent:#ff7a59;
+  --ink:#1b2038;
+  --muted:#5b6480;
+  --line:#e3e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(35,48,97,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,var(--brand),#3f4fa8 60%,#5b6ee1);color:#fff}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0;font-size:.86rem}
+.topbar .tip{opacity:.9}
+.topbar .tip strong{color:#ffd7c7}
+
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.16rem;font-weight:800;letter-spacing:.5px;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;flex:none;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--muted);transition:.2s}
+.nav-links a:hover{color:var(--brand);background:#eef1fc}
+.nav-links a.active{color:var(--brand);background:#eef1fc;font-weight:700}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#f1f4fd;border:1px solid var(--line);border-radius:10px;padding:.3rem .6rem;gap:.4rem}
+.search-box input{border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand-2)}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--brand);transition:.25s}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:20px}
+.burger span:nth-child(3){top:26px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#20294f,#2b3a8c 45%,#5b6ee1)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,122,89,.35),transparent 55%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem;color:#fff}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:.2rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7c7}
+.hero p{color:#d7ddf8;margin:0 0 1.4rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.3rem;border-radius:11px;font-weight:700;font-size:.96rem;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#2a1508}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,122,89,.4)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.2);padding-top:1.1rem}
+.hero-stats div{font-size:.85rem;color:#c9d2f7}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff}
+.hero-art{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.25);box-shadow:0 18px 40px rgba(6,10,30,.45)}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);font-weight:800;margin-bottom:.4rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .6rem;line-height:1.4}
+.sec-head p{color:var(--muted);margin:0;font-size:.97rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* 内容流 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.anime-card{overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.anime-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(35,48,97,.16)}
+.anime-card .thumb{position:relative;overflow:hidden}
+.anime-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.anime-card:hover .thumb img{transform:scale(1.06)}
+.badge{position:absolute;top:.6rem;left:.6rem;background:rgba(27,32,56,.82);color:#fff;font-size:.74rem;padding:.18rem .55rem;border-radius:7px;letter-spacing:.5px}
+.badge.hot{background:var(--accent);color:#2a1508;font-weight:700}
+.anime-card .body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.anime-card h3{font-size:1.02rem;margin:0;line-height:1.5}
+.anime-card p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.7}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.55rem}
+.chip{font-size:.76rem;background:#eef1fc;color:var(--brand);padding:.15rem .55rem;border-radius:6px}
+.like-btn{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:8px;padding:.22rem .55rem;font-size:.8rem;color:var(--muted);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.25rem}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:#fff1eb;border-color:var(--accent);color:#d54f22;font-weight:700}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tag{background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:.36rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:1rem;border:1px dashed var(--line);border-radius:12px;background:#fff}
+.empty-tip.show{display:block}
+
+/* 特色条 */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature{padding:1.3rem 1.2rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:.25s}
+.feature:hover{border-color:var(--brand-2);transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{width:44px;height:44px;border-radius:12px;background:#eef1fc;color:var(--brand);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.7rem;font-weight:800}
+.feature h3{margin:0 0 .35rem;font-size:1rem}
+.feature p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.7}
+
+/* 文章 / 资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:170px 1fr;gap:1rem;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.25s}
+.news-item:hover{box-shadow:var(--shadow);border-color:var(--brand-2)}
+.news-item img{border-radius:10px;width:100%;height:100%;min-height:110px;object-fit:cover}
+.news-item h3{margin:.1rem 0 .4rem;font-size:1.03rem;line-height:1.5}
+.news-item p{margin:0 0 .5rem;color:var(--muted);font-size:.88rem}
+.news-item .meta{display:flex;gap:.7rem;font-size:.78rem;color:#8892ad;flex-wrap:wrap}
+
+/* 日历表 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:.8rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:#eef1fc;color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.5px}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fafbff}
+.status{display:inline-block;font-size:.78rem;padding:.12rem .55rem;border-radius:6px;background:#e8f6ee;color:#1c7a48;font-weight:700}
+.status.soon{background:#fff3e2;color:#ad6212}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--muted);font-size:.9rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+
+/* 行动区 */
+.cta{background:linear-gradient(120deg,#1f2750,#2b3a8c 60%,#5b6ee1);color:#fff;border-radius:20px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.2vw,1.8rem)}
+.cta p{color:#d4dbfa;margin:0 0 1rem;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.mini-panel{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:1.1rem}
+.mini-panel h3{margin:0 0 .5rem;font-size:1rem}
+.mini-panel ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:#dfe5ff;line-height:1.9}
+
+/* 收藏 & Toast */
+.fav-btn{background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:.4rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.on{background:#fff1eb;border-color:var(--accent);color:#d54f22;font-weight:700}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1b2038;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(43,58,140,.35);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* 页脚 */
+footer{background:#161b33;color:#aab3d1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.87rem;line-height:2}
+footer a:hover{color:#ffd7c7}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 2.8rem}
+  .grid-3,.grid-4,.feature-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr;padding:2rem 1.4rem}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .search-box input{width:7rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.1rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;box-shadow:0 12px 26px rgba(20,28,60,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .8rem}
+  .nav-tools{order:3}
+  .search-box{display:none}
+  .grid-3,.grid-2,.grid-4,.feature-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:170px}
+  section{padding:2.4rem 0}
+  .topbar .tip{font-size:.78rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="tip">天堂动漫网官网入口 · 每日更新热播番剧与<strong>高清在线观看</strong>资源</span>
+    <span class="tip">服务时间：全年无休 · 内容持续更新</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="天堂动漫网官网入口 首页">
+      <span class="mark" aria-hidden="true">天</span>
+      天堂动漫网
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#catalog">番剧精选</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#news">资讯解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">入口说明</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索番剧名称" aria-label="搜索番剧名称">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" style="color:#ffd7c7;letter-spacing:2px;font-size:.8rem;font-weight:800">品牌官方入口</span>
+        <h1>天堂动漫网官网入口，<em>沉浸在每一帧动漫世界</em></h1>
+        <p>天堂动漫网官网入口是一站式的在线动漫观看服务主页。这里汇聚了当季新番、经典长篇与高分剧场版作品，提供清晰的分类导航、更新日历与资讯解析，让每一位热爱动漫的观众都能快速找到想看的番剧，在线观看体验流畅稳定。无论你是追更党还是补番爱好者，天堂动漫网官网入口都能满足你的日常需求。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">浏览番剧精选</a>
+          <a class="btn btn-ghost" href="#calendar">查看更新日历</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3200+</b>收录番剧作品</div>
+          <div><b>180+</b>年度更新番剧</div>
+          <div><b>7×24</b>官网入口稳定访问</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1000&q=70" alt="天堂动漫网官网入口首页展示的动漫主题视觉画面" loading="lazy" width="1000" height="688">
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色 -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台特点</span>
+        <h2>为什么观众选择天堂动漫网官网入口</h2>
+        <p>天堂动漫网官网入口围绕在线观看体验进行设计，从检索、播放到追踪更新，形成完整的观看闭环。页面信息的组织方式清晰，减少了无效点击，帮助用户更快进入自己喜欢的番剧内容。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">索</div>
+          <h3>分类检索便捷</h3>
+          <p>按题材、年份、更新状态多维筛选，输入关键词即可定位目标番剧，减少查找成本。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>在线观看流畅</h3>
+          <p>番剧分集清晰，支持多线路切换，弱网环境下也能保持良好的加载与播放体验。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">历</div>
+          <h3>更新日历明确</h3>
+          <p>每日更新番剧按时间排列，明确开播与进度，追更不再遗漏任何一集。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">解</div>
+          <h3>资讯解析丰富</h3>
+          <p>番剧背景、制作阵容与剧情点评持续更新，为观众提供观看前后的参考信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 番剧精选 -->
+  <section id="catalog" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">番剧精选</span>
+        <h2>天堂动漫网官网入口热播番剧推荐</h2>
+        <p>以下番剧为天堂动漫网官网入口当前推荐内容，覆盖热血、奇幻、日常、科幻等常见题材。点击标签可进行题材筛选，搜索框也支持按名称即时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="番剧题材筛选">
+        <button class="tag on" data-tag="all">全部</button>
+        <button class="tag" data-tag="热血">热血</button>
+        <button class="tag" data-tag="奇幻">奇幻</button>
+        <button class="tag" data-tag="日常">日常</button>
+        <button class="tag" data-tag="科幻">科幻</button>
+        <button class="tag" data-tag="悬疑">悬疑</button>
+      </div>
+
+      <div class="grid-3" id="animeGrid">
+        <article class="anime-card" data-tag="热血" data-title="星海远征记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=600&q=70" alt="星海远征记 热血番剧封面图" loading="lazy" width="600" height="375">
+            <span class="badge hot">热播中</span>
+          </div>
+          <div class="body">
+            <h3>星海远征记</h3>
+            <p>以宇宙探索为舞台的冒险群像剧，少年驾驶员与舰队伙伴穿越未知星域，寻找失落的母星坐标，剧情节奏紧凑。</p>
+            <div class="card-foot">
+              <span class="chip">热血</span>
+              <button class="like-btn" type="button" data-count="328">👍 <span>328</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="奇幻" data-title="雾都契约录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=600&q=70" alt="雾都契约录 奇幻番剧封面图" loading="lazy" width="600" height="375">
+            <span class="badge">奇幻</span>
+          </div>
+          <div class="body">
+            <h3>雾都契约录</h3>
+            <p>蒸汽雾巷与古旧契约交织的世界观，主角以文字为媒介缔结灵契，用解谜方式推动故事走向，画风偏复古细腻。</p>
+            <div class="card-foot">
+              <span class="chip">奇幻</span>
+              <button class="like-btn" type="button" data-count="246">👍 <span>246</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="日常" data-title="夏日微风社">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=70" alt="夏日微风社 日常番剧封面图" loading="lazy" width="600" height="375">
+            <span class="badge">温情</span>
+          </div>
+          <div class="body">
+            <h3>夏日微风社</h3>
+            <p>以校园社团与乡村夏日为背景的治愈系日常，讲述四位同学一起策划节日活动的故事，节奏舒缓、情绪真挚。</p>
+            <div class="card-foot">
+              <span class="chip">日常</span>
+              <button class="like-btn" type="button" data-count="412">👍 <span>412</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="科幻" data-title="第七码头信号">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476820865390-c52aeebb9891?auto=format&fit=crop&w=600&q=70" alt="第七码头信号 科幻番剧封面图" loading="lazy" width="600" height="375">
+            <span class="badge">新番</span>
+          </div>
+          <div class="body">
+            <h3>第七码头信号</h3>
+            <p>近未来港口城市中的信息追踪故事，主角通过破解旧卫星信号揭开城市隐患，叙事带有明显的科幻推理色彩。</p>
+            <div class="card-foot">
+              <span class="chip">科幻</span>
+              <button class="like-btn" type="button" data-count="187">👍 <span>187</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="悬疑" data-title="钟楼第九夜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=600&q=70" alt="钟楼第九夜 悬疑番剧封面图" loading="lazy" width="600" height="375">
+            <span class="badge hot">口碑好</span>
+          </div>
+          <div class="body">
+            <h3>钟楼第九夜</h3>
+            <p>围绕一座老钟楼展开的悬疑群像，每晚敲响的钟声对应一段被隐藏的往事，层层反转，适合喜欢推理向作品的观众。</p>
+            <div class="card-foot">
+              <span class="chip">悬疑</span>
+              <button class="like-btn" type="button" data-count="298">👍 <span>298</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-tag="热血" data-title="铁轨上的拳风">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=70" alt="铁轨上的拳风 热血运动番剧封面图" loading="lazy" width="600" height="375">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="body">
+            <h3>铁轨上的拳风</h3>
+            <p>少年拳手从废弃铁轨旁的训练场走向职业擂台，热血与成长的交织，动作分镜张力十足，配乐具有强烈记忆点。</p>
+            <div class="card-foot">
+              <span class="chip">热血</span>
+              <button class="like-btn" type="button" data-count="355">👍 <span>355</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的番剧，请更换关键词或切换题材标签后再试。</div>
+    </div>
+  </section>
+
+  <!-- 更新日历 -->
+  <section id="calendar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新日历</span>
+        <h2>天堂动漫网官网入口每周更新安排</h2>
+        <p>本表列出天堂动漫网官网入口当周主要番剧的更新节奏，便于观众安排观看时间。更新时段以平台实际上线为准，节假日前后会有所调整。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">天堂动漫网官网入口每周番剧更新日程表</caption>
+          <thead>
+            <tr><th scope="col">星期</th><th scope="col">代表番剧</th><th scope="col">更新时段</th><th scope="col">本周状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>周一</td><td>星海远征记</td><td>18:00 - 20:00</td><td><span class="status">已更新</span></td></tr>
+            <tr><td>周二</td><td>雾都契约录</td><td>19:00 - 21:00</td><td><span class="status">已更新</span></td></tr>
+            <tr><td>周三</td><td>第七码头信号</td><td>20:00 - 22:00</td><td><span class="status">已更新</span></td></tr>
+            <tr><td>周四</td><td>钟楼第九夜</td><td>19:30 - 21:30</td><td><span class="status">已更新</span></td></tr>
+            <tr><td>周五</td><td>夏日微风社</td><td>18:30 - 20:30</td><td><span class="status soon">待更新</span></td></tr>
+            <tr><td>周六</td><td>铁轨上的拳风</td><td>20:00 - 22:00</td><td><span class="status soon">待更新</span></td></tr>
+            <tr><td>周日</td><td>番剧精选合集</td><td>全天开放</td><td><span class="status">已更新</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top:1.2rem;padding:1.2rem">
+        <h3 style="margin:0 0 .5rem;font-size:1.02rem">更新提醒说明</h3>
+        <p style="margin:0;color:var(--muted);font-size:.9rem">天堂动漫网官网入口的建议观看顺序为：先看热门连载番剧的最新集，再补完近期完结的作品。对于同一时段更新的多部番剧，可根据题材偏好自由安排。若遇到更新延迟，页面状态一般会在半小时内同步刷新，观众可稍后再次访问官网入口获取最新进度。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯解析 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">资讯与解析</span>
+        <h2>天堂动漫网官网入口番剧动态与观看指南</h2>
+        <p>这里整理天堂动漫网官网入口近期的内容动态、作品解析与观看建议，帮助观众在进入在线观看前了解作品特点与制作背景。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=400&q=70" alt="冬季新番题材分布解析配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>冬季新番题材分布解析：奇幻与日常并行的新趋势</h3>
+            <p>本季天堂动漫网官网入口在册的新番中，奇幻题材占比持续上升，日常治愈类稳中有升。从世界观搭建到角色设计，制作方更强调情绪节奏的层次感，观众在单集时长有限的情况下也能获得完整体验。</p>
+            <div class="meta"><span>更新于 2026-12-01</span><span>作者：内容编辑部</span><span>阅读 2.4k</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=70" alt="番剧在线观看体验优化说明配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>观看体验优化说明：从检索到播放的完整链路</h3>
+            <p>天堂动漫网官网入口对检索、分类与播放页进行了整体优化，番剧卡片信息更集中，分集列表加载更快。对于经常追更的观众，更新日历与站内搜索的配合明显减少了重复查找的麻烦。</p>
+            <div class="meta"><span>更新于 2026-11-27</span><span>作者：产品体验组</span><span>阅读 1.9k</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=70" alt="高分剧场版作品盘点配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>高分剧场版盘点：值得反复回看的六部作品</h3>
+            <p>剧场版在叙事密度与视听表现上更容易打动观众。天堂动漫网官网入口整理了六部口碑稳定的作品，覆盖成长、奇幻与现实题材，适合周末一次性连续观看，也适合作为补番入门的推荐清单。</p>
+            <div class="meta"><span>更新于 2026-11-22</span><span>作者：番剧推荐组</span><span>阅读 3.1k</span></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=400&q=70" alt="配乐与声优表现解析配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>配乐与声优表现解析：氛围感如何塑造作品记忆点</h3>
+            <p>一部番剧能否被记住，配乐与声优往往起到关键作用。近期数部作品在开场曲与情绪段落处理上各有特色，天堂动漫网官网入口的解析栏目对这些细节做了梳理，方便观众在观看时留意节奏变化。</p>
+            <div class="meta"><span>更新于 2026-11-18</span><span>作者：内容编辑部</span><span>阅读 1.5k</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于天堂动漫网官网入口的常见疑问</h2>
+        <p>以下问题整理自用户在天堂动漫网官网入口的常见咨询，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">天堂动漫网官网入口是什么？</button>
+          <div class="faq-a"><p>天堂动漫网官网入口是天堂动漫网面向观众提供的官方访问入口页面，集中呈现番剧精选、更新日历、内容解析与常见问题等信息。通过该入口，观众可以快速了解平台的热播内容与更新安排，并进入在线观看页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到想看的番剧？</button>
+          <div class="faq-a"><p>可以使用页面顶部的搜索框输入番剧名称，也可以在番剧精选区域使用题材标签进行筛选。天堂动漫网官网入口的检索会即时给出反馈，若没有匹配结果，页面会提示更换关键词。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">更新日历的信息准确吗？</button>
+          <div class="faq-a"><p>更新日历按周整理主要番剧的上线时段，遇到节假日或特殊情况会有调整。实际更新时间以站内显示为准，天堂动漫网官网入口建议观众在对应时段前后再次确认最新状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在哪里可以看到作品解析与推荐？</button>
+          <div class="faq-a"><p>页面的资讯与解析板块会持续发布番剧动态、题材盘点与观看指南。天堂动漫网官网入口将这些内容集中呈现，方便观众在观看前了解作品背景，也便于事后回看相关讨论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的标记会保存吗？</button>
+          <div class="faq-a"><p>本页的收藏与点赞用于前台交互演示，状态变化会在当前页面即时反馈，刷新后恢复初始显示。天堂动漫网官网入口的完整功能以站内登录后的个人记录为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#ffd7c7">入口与收藏</span>
+          <h2>把天堂动漫网官网入口加入常用书签</h2>
+          <p>为了更轻松地追更与补番，建议将天堂动漫网官网入口保存为浏览器书签。每次访问都可以直接看到最新番剧推荐、更新日历和内容解析，减少中间搜索步骤。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="copyLinkBtn" type="button">复制官网入口链接</button>
+            <button class="btn btn-ghost" id="favPageBtn" type="button">收藏本页入口</button>
+          </div>
+        </div>
+        <aside class="mini-panel">
+          <h3>观看小贴士</h3>
+          <ul>
+            <li>建议收藏天堂动漫网官网入口，便于直接访问。</li>
+            <li>使用更新日历安排每周追更时间。</li>
+            <li>通过题材标签快速筛选偏好作品。</li>
+            <li>资讯板块可查看作品背景与观看建议。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天堂动漫网官网入口</h4>
+        <p style="font-size:.87rem;line-height:1.9;margin:0">天堂动漫网官网入口为观众提供番剧精选、在线观看指引与更新日历等服务，帮助动漫爱好者更高效地发现与观看喜欢的作品。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#catalog">番剧精选</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+          <li><a href="#news">资讯解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#catalog">热血番剧推荐</a></li>
+          <li><a href="#catalog">奇幻番剧推荐</a></li>
+          <li><a href="#catalog">日常治愈番剧</a></li>
+          <li><a href="#catalog">科幻悬疑番剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#calendar">更新时间说明</a></li>
+          <li><a href="#contact">入口收藏方式</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天堂动漫网官网入口 · 品牌官方页面</span>
+      <span>内容持续更新 · 在线动漫观看服务</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天堂动漫网官网入口",
+  "alternateName":"天堂动漫网",
+  "description":"天堂动漫网官网入口提供热播番剧推荐、更新日历、番剧资讯解析与在线观看指引服务。",
+  "inLanguage":"zh-CN",
+  "url":"https://www.tiantang-anime.example/",
+  "publisher":{
+    "@type":"Organization",
+    "name":"天堂动漫网"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tiantang-anime.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"天堂动漫网官网入口是什么？","acceptedAnswer":{"@type":"Answer","text":"天堂动漫网官网入口是天堂动漫网面向观众提供的官方访问入口页面，集中呈现番剧精选、更新日历、内容解析与常见问题等信息。"}},
+    {"@type":"Question","name":"如何找到想看的番剧？","acceptedAnswer":{"@type":"Answer","text":"可以使用页面顶部的搜索框输入番剧名称，或在番剧精选区域使用题材标签筛选，检索会即时给出反馈。"}},
+    {"@type":"Question","name":"更新日历的信息准确吗？","acceptedAnswer":{"@type":"Answer","text":"更新日历按周整理主要番剧的上线时段，实际更新时间以站内显示为准。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      navLinks.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var tags = document.querySelectorAll('.tag');
+  var cards = Array.from(document.querySelectorAll('#animeGrid .anime-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.getAttribute('data-tag') === currentTag);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var textOk = !kw || title.indexOf(kw) > -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    document.getElementById('catalog').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(cards.some(function(c){ return c.style.display !== 'none'; })){
+      showToast('已为你筛选相关番剧');
+    } else {
+      showToast('未找到匹配番剧，请更换关键词');
+    }
+    document.getElementById('catalog').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('on');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢你的喜爱');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网入口链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('官网入口链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favPageBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.textContent = on ? '已收藏本页入口 ✓' : '收藏本页入口';
+    showToast(on ? '已收藏，欢迎常来天堂动漫网官网入口' : '已取消收藏');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
